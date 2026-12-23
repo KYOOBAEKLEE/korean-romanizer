@@ -6,6 +6,8 @@ Pure Python, standard library only. Runs locally, or with no setup as a hosted A
 
 **[Run it on Apify Store](https://apify.com/korea-opendata/korean-romanizer)** (no install, bulk input, JSON/CSV/Excel output, REST API, Make/Zapier, MCP for AI agents)
 
+Write-up with the rules explained: [Romanizing Korean names and addresses correctly (Silla, not Sinra)](https://dev.to/kyoo_baek_lee/romanizing-korean-names-and-addresses-correctly-silla-not-sinra-15m) on DEV.
+
 ## Why another romanizer?
 
 Most letter-by-letter converters ignore Korean sound changes, so they produce spellings you will never see on a sign. This one applies the pronunciation rules that the official system requires.
