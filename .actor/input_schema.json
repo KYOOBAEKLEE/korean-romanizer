@@ -1,0 +1,38 @@
+{
+  "title": "Korean Romanizer input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "texts": {
+      "title": "Korean texts, names or addresses",
+      "type": "array",
+      "description": "One item per line. Hangul is converted; numbers, Latin letters and punctuation are kept as they are.",
+      "editor": "stringList",
+      "prefill": ["이규백", "서울특별시 종로구 세종대로 175", "신라 왕십리 독립문"]
+    },
+    "mode": {
+      "title": "Mode",
+      "type": "string",
+      "description": "text = general words with pronunciation rules. name = Korean person names (surname + given name, passport spellings). address = place names and addresses (hyphen before 시/구/동/로/길 etc.).",
+      "editor": "select",
+      "enum": ["text", "name", "address"],
+      "enumTitles": ["Text (pronunciation rules)", "Person name", "Address / place name"],
+      "default": "text"
+    },
+    "capitalize": {
+      "title": "Capitalization (text and address modes)",
+      "type": "string",
+      "description": "none = all lowercase, first = first letter of the result, words = first letter of every word.",
+      "editor": "select",
+      "enum": ["none", "first", "words"],
+      "default": "words"
+    },
+    "applyPronunciationRules": {
+      "title": "Apply pronunciation rules",
+      "type": "boolean",
+      "description": "On: 신라 -> Silla, 종로 -> Jongno (official rules). Off: letter by letter (Sinra, Jongro).",
+      "default": true
+    }
+  },
+  "required": ["texts"]
+}

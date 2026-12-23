@@ -1,0 +1,12 @@
+{
+  "actorSpecification": 1,
+  "name": "korean-romanizer",
+  "title": "Korean Romanizer: Hangul to English, Names & Addresses",
+  "description": "Convert Korean (Hangul) text, person names and addresses to English letters with the official Revised Romanization rules. Pronunciation rules (Silla, Jongno, Wangsimni), passport-style name spellings (Kim, Lee, Park) and road-address hyphens (Jongno-gu, Sejong-daero). Bulk input, no API key.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": { "dataset": "./dataset_schema.json" },
+  "dockerfile": "../Dockerfile"
+}

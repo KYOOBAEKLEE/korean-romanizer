@@ -1,0 +1,25 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "input": { "type": "string", "description": "Original Korean text." },
+      "mode": { "type": "string", "description": "text, name or address." },
+      "romanized": { "type": "string", "description": "Main romanized result. For names this is the common passport-style spelling, e.g. Lee Gyubaek." },
+      "surnameRR": { "type": ["string", "null"], "description": "Surname in official Revised Romanization (name mode)." },
+      "surnameCommon": { "type": ["string", "null"], "description": "Most common passport spelling of the surname (name mode)." },
+      "surnameAlternatives": { "type": ["array", "null"], "description": "Other spellings of the surname seen in passports (name mode)." },
+      "givenNameRR": { "type": ["string", "null"], "description": "Given name in Revised Romanization (name mode)." },
+      "givenNameHyphenated": { "type": ["string", "null"], "description": "Given name with a hyphen between syllables, e.g. Gyu-baek (name mode)." },
+      "passportStyle": { "type": ["string", "null"], "description": "SURNAME GIVENNAME in capitals (name mode)." },
+      "westernOrder": { "type": ["string", "null"], "description": "Given name first, then surname (name mode)." }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Results",
+      "transformation": { "fields": ["input", "romanized", "surnameRR", "surnameAlternatives", "givenNameHyphenated", "passportStyle"] },
+      "display": { "component": "table" }
+    }
+  }
+}

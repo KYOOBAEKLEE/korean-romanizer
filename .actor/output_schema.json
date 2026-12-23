@@ -1,0 +1,7 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Korean Romanizer output",
+  "properties": {
+    "results": { "type": "string", "title": "Romanized results", "template": "{{links.apiDefaultDatasetUrl}}/items" }
+  }
+}
